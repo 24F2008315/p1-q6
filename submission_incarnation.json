@@ -1,0 +1,6 @@
+{
+  "prompt": "Programmatically generated using Python numpy/PIL. Eye-level field scene: golden-hour sky with sun glow (upper right), atmospheric haze at horizon, multi-layer grass texture with foreground blade detail. Background: smooth wooden fence with evenly-spaced posts and three horizontal rails running straight across the scene. Foreground: 15 red-flagged surveyor stakes planted in the ground at scattered heights (representing noisy data points). A yellow twine rope threads through every single stake exactly — zigzagging wildly up and down — rendered with bezier catenary sag, shadow, and highlight. The rope connects all stakes regardless of how far off-course it must go. Vignette, contrast and color enhancement applied.",
+  "model": "Python numpy 1.26 + PIL 12.1.1 (programmatic scene rendering, no generative AI image model)",
+  "concept": "overfitting",
+  "metaphor": "Yellow twine connecting every noisy stake exactly (the overfitted model) zigzags wildly while the straight background fence (the true function) runs smooth and undisturbed."
+}
